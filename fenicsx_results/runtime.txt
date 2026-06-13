@@ -1,0 +1,6 @@
+Runtime: 0.2894 seconds
+Number of mesh intervals: 100
+Number of time steps: 300
+dt: 1e-05
+epsilon: 0.02
+lambda: 0.0004

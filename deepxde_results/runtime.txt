@@ -1,0 +1,6 @@
+Runtime: 673.5085 seconds
+T: 0.003
+epsilon: 0.02
+lambda: 0.0004
+Network: [2, 64, 64, 64, 64, 2]
+Optimizer: Adam + L-BFGS
